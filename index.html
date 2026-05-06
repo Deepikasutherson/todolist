@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoList</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+<body>
+    <header>
+<h1>To Do List   </h1>
+    </header>
+    <div class="input-container" id="input-container">
+        <input type="text" id="item-Name" class="item" placeholder="Item Name" >
+     <input type="date" id="deadline" class="item" placeholder="Deadline ">
+       <select name="priority" class="item" id="priority">
+        <option value="priority">Priority</option>
+        <option value="high">High</option>  
+        <option value="medium">Medium</option>
+        <option value="low">Low</option>
+       </select>
+        <button id="add-item" class="item">Add Item</button>
+        </div>
+<div class="list-container">
+ <h2>Today’s TodoList</h2>
+    
+    <div class="todo-lists" id="today-todo-list"></div>
+    <h2>Future TodoList</h2>
+    <div class="todo-lists" id="future-todo-list"></div>
+    <h2>Completed TodoList </h2>
+    <div class="todo-lists" id="completed-todo-list"></div>
+</div>
+       
+    <script src="script.js"></script>
+</body>
+</html>

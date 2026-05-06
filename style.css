@@ -1,0 +1,72 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+header{
+    font-size:50px;
+    font-weight:600;
+    color:black;
+    text-align:center;
+    margin-top:auto
+}
+#input-container{
+    display:flex;
+    justify-content:center;
+    margin-top:20px;
+}
+.item{
+    width:300px;
+    height:100px;
+    font-size:30px;
+    padding:10px;
+    border:1px solid black;
+    border-radius:5px;
+    margin-left:50px;
+    gap:40px;
+}
+#add-item{
+    background-color:black;
+    color:white;
+    border:none;
+    cursor:pointer;
+    width:200px;
+    height:100px;
+    font-size:30px;
+}
+#add-item:hover{
+background-color:blue;
+}
+button{
+    margin-left:30px;
+}
+h2{
+    display:block;
+    margin-top:50px;
+    font-size:30px;
+margin-left:20px;
+}
+.list-container{
+    display:flex;
+    flex-direction:column;
+    margin-top:20px;
+}
+.list-container>div>todo-lists{
+    background-color:grey;
+    display:flex;
+    flex-direction:column;
+    width:400px;
+    padding:20px;
+
+}
+.task{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:10px;
+    margin-left:20px;
+    margin-top:10px;
+    background-color: grey;
+    padding:10px;
+    font-size:20px;
+}
